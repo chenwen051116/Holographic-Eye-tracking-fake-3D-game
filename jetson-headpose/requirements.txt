@@ -1,0 +1,5 @@
+dlib
+imutils
+numpy
+opencv-python
+websockets

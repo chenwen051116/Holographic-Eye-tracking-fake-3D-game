@@ -1,0 +1,8 @@
+<linker>
+  <assembly fullname="WebSocketSharp">
+    <type fullname="WebSocketSharp.Server.WebSocketBehavior" preserve="all"/>
+  </assembly>
+  <assembly fullname="Assembly-CSharp">
+    <type fullname="WebSocketSharpServer.CustomWebSocketBehavior" preserve="all"/>
+  </assembly>
+</linker>

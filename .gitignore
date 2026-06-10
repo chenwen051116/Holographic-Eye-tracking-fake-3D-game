@@ -1,0 +1,49 @@
+# Local-only material moved out of the publishable tree
+/local-only/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.venv/
+env/
+venv/
+output.txt
+
+# Jetson local model file
+/jetson-headpose/models/*.dat
+
+# Editor metadata
+.DS_Store
+Thumbs.db
+.idea/
+.vs/
+
+# Unity generated files
+/unity-client/[Ll]ibrary/
+/unity-client/[Tt]emp/
+/unity-client/[Oo]bj/
+/unity-client/[Bb]uild/
+/unity-client/[Bb]uilds/
+/unity-client/[Ll]ogs/
+/unity-client/UserSettings/
+/unity-client/MemoryCaptures/
+/unity-client/Recordings/
+/unity-client/Assets/AssetStoreTools*
+/unity-client/*.csproj
+/unity-client/*.unityproj
+/unity-client/*.sln
+/unity-client/*.suo
+/unity-client/*.tmp
+/unity-client/*.user
+/unity-client/*.userprefs
+/unity-client/*.pidb
+/unity-client/*.booproj
+/unity-client/*.svd
+/unity-client/*.pdb
+/unity-client/*.mdb
+/unity-client/*.opendb
+/unity-client/*.VC.db
